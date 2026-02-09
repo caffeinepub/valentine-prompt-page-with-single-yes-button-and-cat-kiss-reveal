@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no functionality.",
+  "feature_evidence.json": "Records implemented Valentine features with associated files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing key frontend files and their roles in the Valentine app.",
+  "frontend/index.css": "Tailwind base theme mapping many color tokens and layout variables, including light/dark modes.",
+  "frontend/index.html": "HTML entry with Valentine title and Google Fonts for Pacifico and Quicksand.",
+  "frontend/src/App.tsx": "Main React UI showing the Valentine prompt, a single Yes button, and a post-accept cat‑kiss display.",
+  "frontend/src/hooks/useActor.ts": "Hook that creates and manages a backend actor based on Internet Identity authentication.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Authentication provider and hooks for managing Internet Identity login, state, and persistence.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder since no backend queries are needed.",
+  "frontend/src/index.css": "Valentine‑themed global styles, palette, fonts, and custom animations for hearts and transitions.",
+  "frontend/src/main.tsx": "App bootstrap wiring React Query and Internet Identity provider around the main App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending colors, typography, animations, and layout with custom Valentine-themed palette and components.",
+  "project_state.json": "Defines project metadata and feature requirements for a Valentine webpage with a single Yes button and a cat-kiss reveal message."
+}

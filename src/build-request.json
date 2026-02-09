@@ -1,0 +1,100 @@
+{
+  "kind": "build_request",
+  "title": "Valentine prompt page with single Yes button and cat-kiss reveal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page Valentine website that prominently displays the prompt text: \"Will you be my valentine\" and shows only one call-to-action button labeled \"Yes\" (do not include any \"No\" option anywhere in the UI).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make a website that says will you be my valentine and don't add the option of no only yes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On initial load, the page shows the text \"Will you be my valentine\".",
+        "The page contains exactly one response button labeled \"Yes\".",
+        "There is no \"No\" button and no alternate UI path that offers a negative response."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "When the user clicks the \"Yes\" button, reveal a cat-kiss visual/animation and display the message text exactly as: \"I love u bauni \" (including the trailing space).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "if the user clicks on yes make a cat kiss and say \"I love u bauni \""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Before clicking \"Yes\", the \"I love u bauni \" text is not displayed.",
+        "After clicking \"Yes\", the UI shows a cat-kiss visual (e.g., an illustration plus a simple animation such as a bounce/scale/heart pop).",
+        "After clicking \"Yes\", the UI displays the text exactly: \"I love u bauni \" (with the trailing space).",
+        "Clicking \"Yes\" multiple times does not break the UI (the revealed state remains stable)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Apply a cohesive Valentine-themed visual design across the page (warm cream/pink palette, playful typography, and soft rounded UI elements) and ensure the layout is centered and mobile-friendly.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page uses a consistent warm Valentine theme (avoid blue/purple as primary colors).",
+        "Content is centered and readable on common mobile and desktop widths.",
+        "Button and text spacing feel intentional and not default/unstyled."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add the generated cat-kiss image asset(s) to the frontend as static files under frontend/public/assets/generated and render them in the UI for the post-\"Yes\" state.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated image files are present under frontend/public/assets/generated.",
+        "The post-\"Yes\" UI displays the generated cat-kiss image asset(s) from the static assets path (not via backend)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "Use English for any user-facing text.",
+    "Backend must remain single-actor if any backend code is added (not required for this request)."
+  ],
+  "nonGoals": [
+    "Internet Identity authentication.",
+    "Storing responses on the backend or persisting user state across sessions.",
+    "Adding a \"No\" option, alternate negative response flows, or prank UX (e.g., moving buttons)."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Two cute cats kissing illustration on a soft Valentine background (cat-kiss.dim_1200x800.png)",
+      "Small heart puff/sparkle sticker-style icon (heart-puff.dim_256x256.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

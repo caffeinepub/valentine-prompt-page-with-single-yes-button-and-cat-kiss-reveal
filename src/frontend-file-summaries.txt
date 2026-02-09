@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main Valentine's Day single-page application with a prompt asking \"Will you be my valentine\", a single \"Yes\" button, and a reveal state showing cat-kiss image with \"I love u bauni \" message and animations.",
+  "frontend/src/index.css": "Global styles with Valentine-themed OKLCH color palette (cream/pink/rose), custom animations (float, scale-in, heartbeat, bounce), and Pacifico/Quicksand font imports.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Valentine color tokens (cream, blush, pink, rose), custom font families (Pacifico display, Quicksand sans), and increased border radius values for rounded UI elements.",
+  "frontend/index.html": "HTML entry point with updated title and Google Fonts preconnect/stylesheet links for Pacifico and Quicksand fonts.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this client-side only application."
+}

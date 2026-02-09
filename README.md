@@ -1,2 +1,3 @@
-# valentine-prompt-page-with-single-yes-button-and-cat-kiss-reveal
-Exported from Caffeine project: Valentine prompt page with single Yes button and cat-kiss reveal
+## Valentine prompt page with single Yes button and cat-kiss reveal
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

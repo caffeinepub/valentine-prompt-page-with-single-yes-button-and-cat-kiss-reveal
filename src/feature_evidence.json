@@ -1,0 +1,79 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-page-valentine-website-that-prominently-displays-the-prompt-text-will-you-be-my-valentine-and-shows-only-one-call-to-action-button-labeled-yes-do-not-include-any-no-option-anywhere-in-the-ui",
+      "featureTitle": "Create a single-page Valentine website that prominently displays the prompt text: \"Will you be my valentine\" and shows only one call-to-action button labeled \"Yes\" (do not include any \"No\" option anywhere in the UI).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-when-the-user-clicks-the-yes-button-reveal-a-cat-kiss-visual-animation-and-display-the-message-text-exactly-as-i-love-u-bauni-including-the-trailing-space",
+      "featureTitle": "When the user clicks the \"Yes\" button, reveal a cat-kiss visual/animation and display the message text exactly as: \"I love u bauni \" (including the trailing space).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-valentine-themed-visual-design-across-the-page-warm-cream-pink-palette-playful-typography-and-soft-rounded-ui-elements-and-ensure-the-layout-is-centered-and-mobile-friendly",
+      "featureTitle": "Apply a cohesive Valentine-themed visual design across the page (warm cream/pink palette, playful typography, and soft rounded UI elements) and ensure the layout is centered and mobile-friendly.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-generated-cat-kiss-image-asset-s-to-the-frontend-as-static-files-under-frontend-public-assets-generated-and-render-them-in-the-ui-for-the-post-yes-state",
+      "featureTitle": "Add the generated cat-kiss image asset(s) to the frontend as static files under frontend/public/assets/generated and render them in the UI for the post-\"Yes\" state.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

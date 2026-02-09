@@ -1,0 +1,91 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine single-page prompt with Yes-only reveal and cat-kiss",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a single-page view that shows the prompt text and exactly one \"Yes\" button (no negative option anywhere).",
+      "acceptanceCriteria": [
+        "On initial load, the page shows the text \"Will you be my valentine\".",
+        "The page contains exactly one response button labeled \"Yes\".",
+        "There is no \"No\" button and no alternate UI path that offers a negative response."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page React UI with the prompt text \"Will you be my valentine\" and exactly one CTA button labeled \"Yes\" (no other response controls). Use the shadcn-ui Button component to provide consistent styling and interaction; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "On \"Yes\" click, reveal a cat-kiss visual/animation and show the exact message \"I love u bauni \" (including trailing space).",
+      "acceptanceCriteria": [
+        "Before clicking \"Yes\", the \"I love u bauni \" text is not displayed.",
+        "After clicking \"Yes\", the UI shows a cat-kiss visual (e.g., an illustration plus a simple animation such as a bounce/scale/heart pop).",
+        "After clicking \"Yes\", the UI displays the text exactly: \"I love u bauni \" (with the trailing space).",
+        "Clicking \"Yes\" multiple times does not break the UI (the revealed state remains stable)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add local UI state so clicking \"Yes\" reveals the post-click section: show the exact text \"I love u bauni \" (preserve trailing space) and trigger a simple, stable animation (e.g., scale/bounce + heart pop) without introducing any alternate negative response flow. Use Tailwind (including tailwindcss-animate) for animation utility classes; verify the component's usage instructions before implementing if using shadcn-ui elements."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a cohesive Valentine-themed design (cream/pink palette, playful typography, rounded UI) with centered, mobile-friendly layout.",
+      "acceptanceCriteria": [
+        "The page uses a consistent warm Valentine theme (avoid blue/purple as primary colors).",
+        "Content is centered and readable on common mobile and desktop widths.",
+        "Button and text spacing feel intentional and not default/unstyled."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add global styles and theme tokens (CSS variables used by Tailwind/shadcn) to implement a warm cream/pink Valentine palette, rounded feel, and comfortable spacing defaults; avoid blue/purple as primary colors."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with small Valentine-specific animations (e.g., gentle pop/bounce) and any needed utility support to keep the layout centered and mobile-friendly."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Include a playful, readable web font (via standard link tags) and apply it globally (through CSS) to support the Valentine typography requirement."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add the generated cat-kiss and heart-puff assets under frontend/public/assets/generated and render them in the post-Yes UI.",
+      "acceptanceCriteria": [
+        "Generated image files are present under frontend/public/assets/generated.",
+        "The post-\"Yes\" UI displays the generated cat-kiss image asset(s) from the static assets path (not via backend)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/cat-kiss.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated static image asset file to the app at the required path so it can be rendered directly by the frontend in the post-\"Yes\" state."
+        },
+        {
+          "path": "frontend/public/assets/generated/heart-puff.dim_256x256.png",
+          "operation": "create",
+          "description": "Add the generated heart puff/sparkle sticker-style icon static asset file to the app at the required path for use in the post-\"Yes\" reveal/animation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Render the generated images from the exact static paths frontend/public/assets/generated/cat-kiss.dim_1200x800.png and frontend/public/assets/generated/heart-puff.dim_256x256.png in the post-\"Yes\" section, integrating them with the reveal animation. Verify the component's usage instructions before implementing if using any shadcn-ui components for layout/containers."
+        }
+      ]
+    }
+  ]
+}
